@@ -136,10 +136,10 @@ flowchart LR
 
 ### Скріншоти роботи системи
 
-* `docs/processor-events.png` — журнал сервісу обробки з подіями `geofence_enter`/`geofence_exit`/`delivery_confirmed` та звітом за зміну.
-* `docs/tests.png` — запуск і проходження модульних та інтеграційних тестів (`unittest`).
-* `docs/mqtt-explorer-topics.png` — ієрархія топіків `delivery/VAN-101..103` та `delivery/shift/report` у MQTT Explorer.
-* `docs/mqtt-explorer-report.png` — перегляд JSON-повідомлення `delivery/shift/report` та історії оновлень у MQTT Explorer.
+* ![Журнал сервісу обробки](docs/processor-events.png) — журнал сервісу обробки з подіями `geofence_enter`/`geofence_exit`/`delivery_confirmed` та звітом за зміну.
+* ![Результати тестів](docs/tests.png) — запуск і проходження модульних та інтеграційних тестів (`unittest`).
+* ![Ієрархія топіків у MQTT Explorer](docs/mqtt-explorer-topics.png) — ієрархія топіків `delivery/VAN-101..103` та `delivery/shift/report` у MQTT Explorer.
+* ![Звіт за зміну у MQTT Explorer](docs/mqtt-explorer-report.png) — перегляд JSON-повідомлення `delivery/shift/report` та історії оновлень у MQTT Explorer.
 
 ## Декларація використання ШІ
 
